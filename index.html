@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>PrimeStream Premium Access</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    background:#050505;
+    color:white;
+    overflow-x:hidden;
+}
+
+/* Background */
+
+.bg{
+    position:fixed;
+    inset:0;
+    background:
+    linear-gradient(rgba(0,0,0,.82),rgba(0,0,0,.94)),
+    url('https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?q=80&w=1600&auto=format&fit=crop');
+    background-size:cover;
+    background-position:center;
+    z-index:-2;
+}
+
+.glow1{
+    position:fixed;
+    width:300px;
+    height:300px;
+    border-radius:50%;
+    background:#ff004c;
+    filter:blur(150px);
+    opacity:.18;
+    top:-80px;
+    right:-80px;
+    z-index:-1;
+}
+
+.glow2{
+    position:fixed;
+    width:250px;
+    height:250px;
+    border-radius:50%;
+    background:#ff004c;
+    filter:blur(150px);
+    opacity:.12;
+    bottom:-80px;
+    left:-80px;
+    z-index:-1;
+}
+
+/* Navbar */
+
+nav{
+    width:100%;
+    padding:18px 7%;
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    backdrop-filter:blur(10px);
+    border-bottom:1px solid rgba(255,255,255,.08);
+    position:sticky;
+    top:0;
+    z-index:99;
+}
+
+.logo{
+    font-size:28px;
+    font-weight:700;
+    color:#ff2d55;
+}
+
+.nav-btn{
+    background:#ff2d55;
+    color:white;
+    border:none;
+    padding:12px 20px;
+    border-radius:12px;
+    cursor:pointer;
+    font-weight:600;
+    transition:.3s;
+}
+
+.nav-btn:hover{
+    transform:scale(1.05);
+}
+
+/* Hero */
+
+.hero{
+    min-height:100vh;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    padding:50px 20px;
+}
+
+.wrapper{
+    width:100%;
+    max-width:1250px;
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:45px;
+    align-items:center;
+}
+
+/* Left */
+
+.left h1{
+    font-size:65px;
+    line-height:1.05;
+    margin-bottom:25px;
+}
+
+.left h1 span{
+    color:#ff2d55;
+}
+
+.left p{
+    color:#d2d2d2;
+    font-size:17px;
+    line-height:1.9;
+    margin-bottom:35px;
+    max-width:560px;
+}
+
+/* Stats */
+
+.stats{
+    display:flex;
+    gap:18px;
+    flex-wrap:wrap;
+}
+
+.stat-box{
+    background:rgba(255,255,255,.06);
+    border:1px solid rgba(255,255,255,.08);
+    padding:20px 24px;
+    border-radius:18px;
+    min-width:150px;
+    backdrop-filter:blur(12px);
+}
+
+.stat-box h2{
+    color:#ff2d55;
+    margin-bottom:6px;
+}
+
+/* Form Section */
+
+.form-box{
+    background:rgba(255,255,255,.06);
+    border:1px solid rgba(255,255,255,.08);
+    padding:20px;
+    border-radius:28px;
+    backdrop-filter:blur(18px);
+    box-shadow:0 0 40px rgba(0,0,0,.4);
+    position:relative;
+    overflow:hidden;
+}
+
+.form-box::before{
+    content:'';
+    position:absolute;
+    width:220px;
+    height:220px;
+    background:#ff004c;
+    filter:blur(130px);
+    opacity:.28;
+    top:-80px;
+    right:-80px;
+}
+
+.form-title{
+    font-size:24px;
+    font-weight:600;
+    margin-bottom:18px;
+}
+
+iframe{
+    width:100%;
+    height:720px;
+    border:none;
+    border-radius:20px;
+    background:white;
+}
+
+/* Footer */
+
+footer{
+    text-align:center;
+    padding:35px 20px;
+    color:#bcbcbc;
+    border-top:1px solid rgba(255,255,255,.08);
+}
+
+footer span{
+    color:#ff2d55;
+    font-weight:600;
+}
+
+/* Responsive */
+
+@media(max-width:1000px){
+
+.wrapper{
+    grid-template-columns:1fr;
+}
+
+.left{
+    text-align:center;
+}
+
+.left p{
+    margin:auto auto 35px;
+}
+
+.stats{
+    justify-content:center;
+}
+
+.left h1{
+    font-size:46px;
+}
+
+iframe{
+    height:680px;
+}
+
+}
+
+@media(max-width:520px){
+
+.left h1{
+    font-size:36px;
+}
+
+.stat-box{
+    width:100%;
+}
+
+nav{
+    padding:16px 5%;
+}
+
+.logo{
+    font-size:24px;
+}
+
+}
+
+</style>
+</head>
+<body>
+
+<div class="bg"></div>
+<div class="glow1"></div>
+<div class="glow2"></div>
+
+<!-- NAVBAR -->
+
+<nav>
+
+<div class="logo">
+PrimeStream
+</div>
+
+<button class="nav-btn">
+VIP Access
+</button>
+
+</nav>
+
+<!-- HERO -->
+
+<section class="hero">
+
+<div class="wrapper">
+
+<!-- LEFT -->
+
+<div class="left">
+
+<h1>
+Unlimited <span>Web Series</span><br>
+Streaming Access
+</h1>
+
+<p>
+Unlock premium web series collections, hidden episodes,
+VIP streaming features, early releases, and high-quality
+content access through our secure streaming portal.
+</p>
+
+<div class="stats">
+
+<div class="stat-box">
+<h2>12K+</h2>
+<p>Premium Users</p>
+</div>
+
+<div class="stat-box">
+<h2>850+</h2>
+<p>Series Library</p>
+</div>
+
+<div class="stat-box">
+<h2>4.9★</h2>
+<p>User Rating</p>
+</div>
+
+</div>
+
+</div>
+
+<!-- RIGHT -->
+
+<div class="form-box">
+
+<div class="form-title">
+Activate Your Premium Access
+</div>
+
+<iframe
+src="https://forms.zohopublic.in/destinhub1/form/PrimeStream/formperma/SUpemTbwELW0cRfpYWnglcEKSOMXQ30gn2HDaI_89jk"
+allowfullscreen>
+</iframe>
+
+</div>
+
+</div>
+
+</section>
+
+<footer>
+Designed by <span>Aditya Singh</span> • Smart Streaming UI
+</footer>
+
+</body>
+</html>
